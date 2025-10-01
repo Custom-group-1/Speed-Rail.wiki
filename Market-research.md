@@ -1,5 +1,12 @@
 # Nghiên cứu Thị trường
 
+## Mục lục
+- [1. Các công cụ hiện có](#1-các-công-cụ-hiện-có)
+- [2. Tổng quan](#2-tổng-quan)
+- [3. Insight chính](#3-insight-chính)
+
+---
+
 ## 1. Các công cụ hiện có
 
 ### a. Fribbels Star Rail Optimizer
