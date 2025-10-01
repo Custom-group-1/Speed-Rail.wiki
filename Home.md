@@ -26,7 +26,7 @@ Vấn đề này tồn tại đã lâu vì nhiều lý do:
 ---
 
 ## 3. How — Speed Rail hoạt động như thế nào
-Việc phát triển ứng dụng sẽ được chia làm hai giai đoạn:
+Sau khi trải qua việc [Phân tích thị trường](Market-research) và [Khảo sát thị trường](Survey-research). Việc phát triển ứng dụng sẽ được chia làm hai giai đoạn:
 ### 3.1. Chức năng cốt lõi (Core Feature):
 - Xây dựng một giao diện đơn giản nơi người dùng có thể nhập chỉ số
 - SPD của nhân vật và xem các lượt đi của họ được biểu diễn trên một thanh thời gian (timeline) dựa trên Action Value (AV).
