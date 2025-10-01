@@ -54,5 +54,5 @@ Là một ứng dụng web, "Speed Rail" có thể được truy cập mọi lú
 
 ---
 
-## 7. Hướng dẫn sử dụng
+## 7. Hướng dẫn cài đặt & sử dụng
 Will update in future!!!
