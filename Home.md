@@ -53,3 +53,6 @@ Là một ứng dụng web, "Speed Rail" có thể được truy cập mọi lú
 ![Business Model Canvas](https://github.com/Custom-group-1/Speed-Rail/blob/c8dd6b9e5007a5e0ffb91c9b15d57733afe91abe/Resources/Images/Assignment%20%231%20-%20Project%20Setup%20(Business%20Canvas).png)
 
 ---
+
+## 7. Hướng dẫn sử dụng
+Will update in future!!!
