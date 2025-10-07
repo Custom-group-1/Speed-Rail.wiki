@@ -4,7 +4,8 @@
 - [1. Thông tin sơ lược về nội dung khảo sát](#1-thông-tin-sơ-lược-về-nội-dung-khảo-sát)
 - [2. Tóm tắt kết quả khảo sát thu được](#2-tóm-tắt-kết-quả-khảo-sát-thu-được)
 - [3. Phân tích kết quả khảo sát](#3-phân-tích-kết-quả-khảo-sát)
-- [4. Đường link khảo sát](#4-đường-link-khảo-sát)
+- [4. MVP Feature](#4-mvp-feature)
+- [5. Đường link khảo sát](#4-đường-link-khảo-sát)
 
 ---
 
@@ -66,6 +67,17 @@ Từ đó cho thấy có 1 công cụ thật sự giải quyết vấn đề nà
 
 ---
 
-## 4. Đường link khảo sát
+## 4. MVP Feature
+| **Must-Have** | **Should-Have** |
+|---------------|-----------------|
+| Đăng nhập, đăng xuất, xác thực | Tài khoản "Nâng cao" (Premium - Cung cấp nhiều tiện ích và mở rộng nhiều tính năng) |
+| Thông tin người chơi | Tùy chỉnh môi trường, thay đổi AV của mỗi chu kỳ (cycle) |
+| Thông báo | Mô phỏng hiệu ứng động |
+| Tính toán "Speedtune" | Tích hợp Database lưu trữ SPD của đối thủ |
+| | Nhận xét và xếp hạng |
+
+---
+
+## 5. Đường link khảo sát
 
 - [Mở Google Form khảo sát](https://forms.gle/LWUhnUn8pp3yzMA3A)
