@@ -32,6 +32,13 @@ Sau khi trải qua việc [Phân tích thị trường](Market-research) và [Kh
 - SPD của nhân vật và xem các lượt đi của họ được biểu diễn trên một thanh thời gian (timeline) dựa trên Action Value (AV).
 - Áp dụng công thức tính AV cơ bản (AV = 10000 / SPD) để xác định khoảng cách giữa các lượt.
 - Cho phép tối đa 4 nhân vật cùng 1 lúc để mô phỏng một đội hình hoàn chỉnh.
+
+Userflow Diagram của chức năng thêm nhân vật và quản lý nhân vật:
+
+![alt](https://github.com/Custom-group-1/Speed-Rail/blob/60d8d675d549d83f4cd1ba2f5a90883869d70e7e/Resources/Images/CharacterFlow.png)
+
+![alt](https://github.com/Custom-group-1/Speed-Rail/blob/60d8d675d549d83f4cd1ba2f5a90883869d70e7e/Resources/Images/userflowDiagram.png)
+
 ### 3.2. Chức năng nâng cao:
 - Tùy chỉnh môi trường: Cho phép người dùng điều chỉnh tổng AV của mỗi chu kỳ (cycle) và chia trận đấu thành nhiều Wave (ví dụ: Wave 1, Wave 2 trong Sảnh Đường Lãng Quên).
 - Mô phỏng hiệu ứng động: Người dùng có thể bấm vào một lượt đi bất kỳ và thiết lập các hiệu ứng như đẩy nhanh lượt (Action Advance) hoặc thay đổi SPD tạm thời (ví dụ: hiệu ứng của điểm kỹ năng).
