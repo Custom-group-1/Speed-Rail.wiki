@@ -81,7 +81,8 @@ Bảng dưới đây đã phân loại các tính năng dự kiến thành hai n
 | Thông tin người chơi | Tùy chỉnh môi trường, thay đổi AV của mỗi chu kỳ (cycle) |
 | Thông báo | Mô phỏng hiệu ứng động |
 | Tính toán "Speedtune" | Tích hợp Database lưu trữ SPD của đối thủ |
-| | Nhận xét và xếp hạng |
+| Thêm và quản lý đội hình nhân vật | Nhận xét và xếp hạng |
+| | Mô phỏng các hiệu ứng hành động, kĩ năng giúp tăng tốc tạm thời |
 
 ---
 
