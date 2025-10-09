@@ -54,6 +54,7 @@ Từ những nhận định trên có thể đưa ra 1 giả định mới, Spee
 Để xác định giả định này, nhóm đã hỏi những người tham gia liệu có quan tâm đến việc hoàn thành game một các tối ưu nhất hay còn được gọi là “0 cycle”.
 
 Kết quả khảo sát người tham gia đã từng xem hướng dẫn tối ưu chưa:
+
 ![alt](https://github.com/Custom-group-1/Speed-Rail/blob/cd8b449054344efdc90733b60ce52ec8124fcdb7/Resources/Images/survey4.png)
 
 Khảo sát cho thấy insight là có đến 68% người chơi thật sự quan tâm đến vấn đề này. Tuy nhiên điều này dẫn đến 1 câu hỏi rằng vì sao đã coi hướng dẫn nhưng họ vẫn gặp khó khăn trong việc qua màn?
@@ -68,6 +69,12 @@ Từ đó cho thấy có 1 công cụ thật sự giải quyết vấn đề nà
 ---
 
 ## 4. MVP Feature
+Thông qua việc khảo sát các tính năng mà người dùng mong muốn cũng như thảo luận về các tính năng cho hệ thống
+
+![alt](https://github.com/Custom-group-1/Speed-Rail/blob/60d8d675d549d83f4cd1ba2f5a90883869d70e7e/Resources/Images/survey6.png)
+
+Bảng dưới đây đã phân loại các tính năng dự kiến thành hai nhóm chính: "Must-Have" (những tính năng bắt buộc phải có để sản phẩm hoạt động và giải quyết vấn đề cốt lõi) và "Should-Have" (những tính năng mong muốn thêm vào để tăng trải nghiệm người dùng, nhưng có thể bổ sung sau giai đoạn MVP).
+
 | **Must-Have** | **Should-Have** |
 |---------------|-----------------|
 | Đăng nhập, đăng xuất, xác thực | Tài khoản "Nâng cao" (Premium - Cung cấp nhiều tiện ích và mở rộng nhiều tính năng) |
